@@ -265,9 +265,8 @@ verify-no-changes: bundle-reset ## verify no there are no un-staged changes and 
 # Run tests
 # Use TEST_OPS to pass further options to `go test` (e.g. verbosity and/or -ginkgo.focus)
 export TEST_OPS ?=
-# Packages whose tests need the envtest API server: the reconciler, the admission
-# webhooks that the WAO manager serves, and the built manager binary.
-ENVTEST_PACKAGES := ./internal/controller/... ./internal/webhooks/... ./cmd/...
+# Manager tests, including suites that use the envtest API server.
+ENVTEST_PACKAGES := ./internal/controller/... ./internal/tlspolicy/... ./internal/webhooks/... ./cmd/...
 .PHONY: test
 test: test-no-verify-changes verify-no-changes ## Run tests and verify no changes
 
