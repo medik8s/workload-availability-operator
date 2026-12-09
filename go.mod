@@ -7,10 +7,10 @@ toolchain go1.26.5
 require (
 	github.com/go-logr/logr v1.4.4
 	github.com/medik8s/common v1.17.0
-	github.com/medik8s/fence-agents-remediation/v5 v5.0.0-20261103000740-58e8107d32e5
-	github.com/medik8s/node-healthcheck-operator/v5 v5.0.0-20261103000740-8b326d3acfe5
-	github.com/medik8s/node-maintenance-operator/v5 v5.0.0-20261013171824-5baa709167a2
-	github.com/medik8s/self-node-remediation/v5 v5.0.0-20261102205523-96a9372cda44
+	github.com/medik8s/fence-agents-remediation/v5 v5.0.0-20261117085515-28d5cef176df
+	github.com/medik8s/node-healthcheck-operator/v5 v5.0.0-20261117091047-986a7b6fc132
+	github.com/medik8s/node-maintenance-operator/v5 v5.0.0-20261207074326-cc6525e05915
+	github.com/medik8s/self-node-remediation/v5 v5.0.0-20261112122450-f351ba9a484d
 	github.com/onsi/ginkgo/v2 v2.32.1
 	github.com/onsi/gomega v1.42.1
 	github.com/openshift/api v0.0.0-20260805215214-cfb63858e9d7
@@ -59,7 +59,7 @@ require (
 	github.com/google/go-cmp v0.7.0 // indirect
 	github.com/google/pprof v0.0.0-20260402051712-545e8a4df936 // indirect
 	github.com/google/uuid v1.6.0 // indirect
-	github.com/grpc-ecosystem/grpc-gateway/v2 v2.27.7 // indirect
+	github.com/grpc-ecosystem/grpc-gateway/v2 v2.29.0 // indirect
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/json-iterator/go v1.1.12 // indirect
 	github.com/modern-go/concurrent v0.0.0-20180306012644-bacd9c7ef1dd // indirect
@@ -76,12 +76,12 @@ require (
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
 	go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.70.0 // indirect
 	go.opentelemetry.io/otel v1.45.0 // indirect
-	go.opentelemetry.io/otel/exporters/otlp/otlptrace v1.40.0 // indirect
-	go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc v1.40.0 // indirect
+	go.opentelemetry.io/otel/exporters/otlp/otlptrace v1.45.0 // indirect
+	go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc v1.45.0 // indirect
 	go.opentelemetry.io/otel/metric v1.45.0 // indirect
 	go.opentelemetry.io/otel/sdk v1.45.0 // indirect
 	go.opentelemetry.io/otel/trace v1.45.0 // indirect
-	go.opentelemetry.io/proto/otlp v1.9.0 // indirect
+	go.opentelemetry.io/proto/otlp v1.11.0 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
 	go.uber.org/zap v1.28.0 // indirect
 	go.yaml.in/yaml/v2 v2.4.3 // indirect
