@@ -22,12 +22,18 @@ metadata:
       ]
     capabilities: Basic Install
     categories: OpenShift Optional
+    certified: "false"
     console.openshift.io/plugins: '["node-remediation-console-plugin"]'
     description: Proof of concept single operator that installs the six medik8s workload availability operators (NHC, SNR, SBR, FAR, MDR, NMO) as managed operands.
     operatorframework.io/suggested-namespace: openshift-workload-availability
     operatorframework.io/suggested-namespace-template: '{"kind":"Namespace","apiVersion":"v1","metadata":{"name":"openshift-workload-availability","annotations":{"openshift.io/node-selector":""}}}'
-    repository: https://github.com/jwmatthews/wao_poc
-    support: Proof of concept, unsupported
+    repository: https://github.com/medik8s/workload-availability-operator
+    support: Red Hat
+  labels:
+    operatorframework.io/arch.amd64: supported
+    operatorframework.io/arch.arm64: supported
+    operatorframework.io/arch.ppc64le: supported
+    operatorframework.io/arch.s390x: supported
   name: workload-availability-operator.v5.1.0
   namespace: placeholder
 spec:
@@ -516,10 +522,17 @@ spec:
     - node
     - availability
     - medik8s
-  maturity: alpha
+  links:
+    - name: Workload Availability Operator
+      url: https://github.com/medik8s/workload-availability-operator
+  maintainers:
+    - email: medik8s@googlegroups.com
+      name: Medik8s Team
+  maturity: stable
   minKubeVersion: 1.29.0
   provider:
-    name: wao_poc
+    name: Red Hat
+    url: https://www.redhat.com
   relatedImages:
     - image: quay.io/medik8s/node-healthcheck-operator@sha256:663b732436fb0da81098502d6844321ec9d098b89186bbef47ee1ac3debb3ec4
       name: nhc-manager
