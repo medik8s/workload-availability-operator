@@ -125,7 +125,7 @@ spec:
             - name: RELATED_IMAGE_NHC_MANAGER
               value: quay.io/medik8s/node-healthcheck-operator:5.9-latest
             - name: RELATED_IMAGE_NHC_CONSOLE
-              value: quay.io/medik8s/node-remediation-console:5.9-latest
+              value: quay.io/medik8s/node-remediation-console:v5.9.0
             - name: RELATED_IMAGE_SNR_MANAGER
               value: quay.io/medik8s/self-node-remediation-operator:5.9-latest
             - name: RELATED_IMAGE_SBR_MANAGER

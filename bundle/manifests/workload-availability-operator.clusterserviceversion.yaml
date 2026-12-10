@@ -38,7 +38,7 @@ metadata:
     categories: OpenShift Optional
     certified: "false"
     console.openshift.io/plugins: '["node-remediation-console-plugin"]'
-    createdAt: "2026-12-10T18:07:08Z"
+    createdAt: ""
     description: Proof of concept single operator that installs the six medik8s workload availability operators (NHC, SNR, SBR, FAR, MDR, NMO) as managed operands.
     operatorframework.io/suggested-namespace: openshift-workload-availability
     operatorframework.io/suggested-namespace-template: '{"kind":"Namespace","apiVersion":"v1","metadata":{"name":"openshift-workload-availability","annotations":{"openshift.io/node-selector":""}}}'
@@ -1586,7 +1586,7 @@ spec:
                       - name: RELATED_IMAGE_NHC_MANAGER
                         value: quay.io/medik8s/node-healthcheck-operator:5.9-latest
                       - name: RELATED_IMAGE_NHC_CONSOLE
-                        value: quay.io/medik8s/node-remediation-console:5.9-latest
+                        value: quay.io/medik8s/node-remediation-console:v5.9.0
                       - name: RELATED_IMAGE_SNR_MANAGER
                         value: quay.io/medik8s/self-node-remediation-operator:5.9-latest
                       - name: RELATED_IMAGE_SBR_MANAGER
@@ -1951,7 +1951,7 @@ spec:
   relatedImages:
     - image: quay.io/medik8s/node-healthcheck-operator:5.9-latest
       name: nhc-manager
-    - image: quay.io/medik8s/node-remediation-console:5.9-latest
+    - image: quay.io/medik8s/node-remediation-console:v5.9.0
       name: nhc-console
     - image: quay.io/medik8s/self-node-remediation-operator:5.9-latest
       name: snr-manager

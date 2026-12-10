@@ -12,7 +12,7 @@ operands:
         tag: 5.9-latest
       RELATED_IMAGE_NHC_CONSOLE:
         repository: quay.io/medik8s/node-remediation-console
-        tag: 5.9-latest
+        tag: v5.9.0
   snr:
     source:
       path: ../self-node-remediation
