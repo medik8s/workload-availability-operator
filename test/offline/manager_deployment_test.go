@@ -13,7 +13,7 @@ import (
 const (
 	farInventoryName  = "far-agent-inventory"
 	farInventoryDir   = "/var/run/wao/far-agent-inventory"
-	farInventoryImage = "quay.io/medik8s/fence-agents-remediation-operator:wao"
+	farInventoryImage = "quay.io/medik8s/fence-agents-remediation-operator:5.9-latest"
 )
 
 // The collector command from docs/far-webhooks.md. It reads directory entries only.

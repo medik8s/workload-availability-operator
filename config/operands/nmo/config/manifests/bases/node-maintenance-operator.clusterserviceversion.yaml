@@ -5,7 +5,7 @@ metadata:
     alm-examples: '[]'
     capabilities: Basic Install
     categories: OpenShift Optional
-    containerImage: quay.io/medik8s/node-maintenance-operator:v5.8.0
+    containerImage: quay.io/medik8s/node-maintenance-operator:v99.9.9
     createdAt: ""
     description: Node Maintenance Operator for cordoning and draining nodes.
     olm.skipRange: '>=0.12.0 <5.8.0'
@@ -28,10 +28,10 @@ spec:
         name: nodemaintenances
         version: v1beta1
       specDescriptors:
-      - description: Node name to apply maintanance on/off
+      - description: Node name to apply maintenance on/off
         displayName: Node Name
         path: nodeName
-      - description: Reason for maintanance
+      - description: Reason for maintenance
         displayName: Reason
         path: reason
       statusDescriptors:

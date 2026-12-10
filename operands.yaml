@@ -5,54 +5,54 @@ operands:
   nhc:
     source:
       path: ../node-healthcheck-operator
-      branch: wao
+      branch: medik8s-5.9
     images:
       RELATED_IMAGE_NHC_MANAGER:
         repository: quay.io/medik8s/node-healthcheck-operator
-        tag: wao
+        tag: 5.9-latest
       RELATED_IMAGE_NHC_CONSOLE:
         repository: quay.io/medik8s/node-remediation-console
-        tag: wao
+        tag: 5.9-latest
   snr:
     source:
       path: ../self-node-remediation
-      branch: wao
+      branch: medik8s-5.9
     images:
       RELATED_IMAGE_SNR_MANAGER:
         repository: quay.io/medik8s/self-node-remediation-operator
-        tag: wao
+        tag: 5.9-latest
   sbr:
     source:
       path: ../storage-based-remediation
-      branch: wao
+      branch: medik8s-5.9
     images:
       RELATED_IMAGE_SBR_MANAGER:
         repository: quay.io/medik8s/storage-based-remediation-operator
-        tag: wao
+        tag: 5.9-latest
       RELATED_IMAGE_SBR_AGENT:
         repository: quay.io/medik8s/storage-based-remediation-agent
-        tag: wao
+        tag: 5.9-latest
   far:
     source:
       path: ../fence-agents-remediation
-      branch: wao
+      branch: medik8s-5.9
     images:
       RELATED_IMAGE_FAR_MANAGER:
         repository: quay.io/medik8s/fence-agents-remediation-operator
-        tag: wao
+        tag: 5.9-latest
   mdr:
     source:
       path: ../machine-deletion-remediation
-      branch: wao
+      branch: medik8s-5.9
     images:
       RELATED_IMAGE_MDR_MANAGER:
         repository: quay.io/medik8s/machine-deletion-remediation-operator
-        tag: wao
+        tag: 5.9-latest
   nmo:
     source:
       path: ../node-maintenance-operator
-      branch: wao
+      branch: medik8s-5.9
     images:
       RELATED_IMAGE_NMO_MANAGER:
         repository: quay.io/medik8s/node-maintenance-operator
-        tag: wao
+        tag: 5.9-latest

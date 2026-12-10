@@ -74,7 +74,7 @@ spec:
         # The command reads directory entries only. It does not start the FAR manager or a fence agent.
         # hack/sync-operand-images.sh keeps this image equal to RELATED_IMAGE_FAR_MANAGER.
         - name: far-agent-inventory
-          image: quay.io/medik8s/fence-agents-remediation-operator:wao
+          image: quay.io/medik8s/fence-agents-remediation-operator:5.9-latest
           command:
             - sh
             - -c
@@ -123,21 +123,21 @@ spec:
                 fieldRef:
                   fieldPath: spec.serviceAccountName
             - name: RELATED_IMAGE_NHC_MANAGER
-              value: quay.io/medik8s/node-healthcheck-operator:wao
+              value: quay.io/medik8s/node-healthcheck-operator:5.9-latest
             - name: RELATED_IMAGE_NHC_CONSOLE
-              value: quay.io/medik8s/node-remediation-console:wao
+              value: quay.io/medik8s/node-remediation-console:5.9-latest
             - name: RELATED_IMAGE_SNR_MANAGER
-              value: quay.io/medik8s/self-node-remediation-operator:wao
+              value: quay.io/medik8s/self-node-remediation-operator:5.9-latest
             - name: RELATED_IMAGE_SBR_MANAGER
-              value: quay.io/medik8s/storage-based-remediation-operator:wao
+              value: quay.io/medik8s/storage-based-remediation-operator:5.9-latest
             - name: RELATED_IMAGE_SBR_AGENT
-              value: quay.io/medik8s/storage-based-remediation-agent:wao
+              value: quay.io/medik8s/storage-based-remediation-agent:5.9-latest
             - name: RELATED_IMAGE_FAR_MANAGER
-              value: quay.io/medik8s/fence-agents-remediation-operator:wao
+              value: quay.io/medik8s/fence-agents-remediation-operator:5.9-latest
             - name: RELATED_IMAGE_MDR_MANAGER
-              value: quay.io/medik8s/machine-deletion-remediation-operator:wao
+              value: quay.io/medik8s/machine-deletion-remediation-operator:5.9-latest
             - name: RELATED_IMAGE_NMO_MANAGER
-              value: quay.io/medik8s/node-maintenance-operator:wao
+              value: quay.io/medik8s/node-maintenance-operator:5.9-latest
           image: controller:latest
           name: manager
           ports:
