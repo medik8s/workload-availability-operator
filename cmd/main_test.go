@@ -25,6 +25,7 @@ import (
 	"time"
 
 	corev1 "k8s.io/api/core/v1"
+	apiextensionsv1 "k8s.io/apiextensions-apiserver/pkg/apis/apiextensions/v1"
 	metav1 "k8s.io/apimachinery/pkg/apis/meta/v1"
 	"sigs.k8s.io/controller-runtime/pkg/client"
 	"sigs.k8s.io/controller-runtime/pkg/envtest"
@@ -94,7 +95,7 @@ func writeServingCert(t *testing.T, dir string) {
 	writeFile(t, filepath.Join(dir, "tls.key"), pem.EncodeToMemory(&pem.Block{Type: "EC PRIVATE KEY", Bytes: keyDER}))
 }
 
-func startMainEnv(t *testing.T) *mainEnv {
+func startMainEnv(t *testing.T, crds ...*apiextensionsv1.CustomResourceDefinition) *mainEnv {
 	t.Helper()
 	if os.Getenv("KUBEBUILDER_ASSETS") == "" {
 		t.Fatal("KUBEBUILDER_ASSETS is not set; run this suite through make test or make test-envtest")
@@ -106,7 +107,7 @@ func startMainEnv(t *testing.T) *mainEnv {
 	for _, key := range operandKeys {
 		crdPaths = append(crdPaths, filepath.Join(root, "config", "operands", key, "config", "crd", "bases"))
 	}
-	testEnv := &envtest.Environment{CRDDirectoryPaths: crdPaths, ErrorIfCRDPathMissing: true}
+	testEnv := &envtest.Environment{CRDDirectoryPaths: crdPaths, ErrorIfCRDPathMissing: true, CRDs: crds}
 	cfg, err := testEnv.Start()
 	if err != nil {
 		t.Fatal(err)
