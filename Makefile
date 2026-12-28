@@ -651,6 +651,9 @@ container-build: ## Build containers
 container-push: ## Push containers (NOTE: catalog can't be built before bundle is pushed)
 	$(MAKE) docker-push bundle-push catalog-build catalog-push
 
+.PHONY: container-build-and-push
+container-build-and-push: container-build container-push ## Build and push operator, bundle, and catalog images
+
 # Shared dev environment
 # Uses a local sibling checkout if available (e.g. ../tools),
 # otherwise downloads the tools repo into .tools/ on first dev-* target use.
