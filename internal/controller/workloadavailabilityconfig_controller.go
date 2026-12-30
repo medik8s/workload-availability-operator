@@ -5,6 +5,7 @@ import (
 	"errors"
 	"fmt"
 	"sort"
+	"strings"
 	"time"
 
 	admissionregistrationv1 "k8s.io/api/admissionregistration/v1"
@@ -343,7 +344,7 @@ func (r *WorkloadAvailabilityConfigReconciler) ensureDisabled(ctx context.Contex
 		st.AdmissionReady = ptr.To(r.centralAdmissionReady())
 	}
 	if len(msgs) > 0 {
-		st.Message = fmt.Sprint(msgs)
+		st.Message = strings.Join(msgs, ". ") + "."
 	}
 	return st, nil
 }

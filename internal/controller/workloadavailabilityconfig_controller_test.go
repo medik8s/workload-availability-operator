@@ -867,7 +867,9 @@ var _ = Describe("WorkloadAvailabilityConfig controller", Ordered, func() {
 			g.Expect(c.RetainedResources).To(ConsistOf(
 				"remediation.medik8s.io/v1alpha1 NodeHealthCheck wao-blocked-policy",
 				"remediation.medik8s.io/v1alpha1 NodeHealthCheck wao-idle-policy"))
-			g.Expect(c.Message).To(ContainSubstring("[NodeHealthCheck wao-blocked-policy]: the status shows a remediation"))
+			g.Expect(c.Message).To(HavePrefix("manager removed; "))
+			g.Expect(c.Message).To(ContainSubstring("own procedure. [NodeHealthCheck wao-blocked-policy]: the status shows a remediation"))
+			g.Expect(c.Message).To(HaveSuffix("."))
 			g.Expect(c.Message).To(ContainSubstring("admission rejects the delete"))
 			g.Expect(c.Message).To(ContainSubstring("set the component to Enabled again"))
 			g.Expect(c.Message).To(ContainSubstring("patch to the status subresource"))
