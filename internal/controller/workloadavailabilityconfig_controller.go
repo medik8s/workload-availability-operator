@@ -323,6 +323,7 @@ func (r *WorkloadAvailabilityConfigReconciler) ensureDisabled(ctx context.Contex
 		return st, err
 	}
 	st.RetainedResources = retained
+	// The entries are joined with ". ", so they must not end with punctuation.
 	var msgs []string
 	if len(retained) > 0 {
 		st.Phase = v1alpha1.ComponentPhaseDisableIncomplete
